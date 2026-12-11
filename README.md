@@ -101,6 +101,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0541-reverse-string-ii](https://github.com/YUVARAJRAMESH2007/leetcode_solution/tree/master/0541-reverse-string-ii) |
 | [0556-next-greater-element-iii](https://github.com/YUVARAJRAMESH2007/leetcode_solution/tree/master/0556-next-greater-element-iii) |
 | [0567-permutation-in-string](https://github.com/YUVARAJRAMESH2007/leetcode_solution/tree/master/0567-permutation-in-string) |
+| [0647-palindromic-substrings](https://github.com/YUVARAJRAMESH2007/leetcode_solution/tree/master/0647-palindromic-substrings) |
 | [0657-robot-return-to-origin](https://github.com/YUVARAJRAMESH2007/leetcode_solution/tree/master/0657-robot-return-to-origin) |
 | [0709-to-lower-case](https://github.com/YUVARAJRAMESH2007/leetcode_solution/tree/master/0709-to-lower-case) |
 | [0771-jewels-and-stones](https://github.com/YUVARAJRAMESH2007/leetcode_solution/tree/master/0771-jewels-and-stones) |
@@ -149,6 +150,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0541-reverse-string-ii](https://github.com/YUVARAJRAMESH2007/leetcode_solution/tree/master/0541-reverse-string-ii) |
 | [0556-next-greater-element-iii](https://github.com/YUVARAJRAMESH2007/leetcode_solution/tree/master/0556-next-greater-element-iii) |
 | [0567-permutation-in-string](https://github.com/YUVARAJRAMESH2007/leetcode_solution/tree/master/0567-permutation-in-string) |
+| [0647-palindromic-substrings](https://github.com/YUVARAJRAMESH2007/leetcode_solution/tree/master/0647-palindromic-substrings) |
 | [0977-squares-of-a-sorted-array](https://github.com/YUVARAJRAMESH2007/leetcode_solution/tree/master/0977-squares-of-a-sorted-array) |
 | [1346-check-if-n-and-its-double-exist](https://github.com/YUVARAJRAMESH2007/leetcode_solution/tree/master/1346-check-if-n-and-its-double-exist) |
 | [2396-strictly-palindromic-number](https://github.com/YUVARAJRAMESH2007/leetcode_solution/tree/master/2396-strictly-palindromic-number) |
@@ -274,6 +276,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0062-unique-paths](https://github.com/YUVARAJRAMESH2007/leetcode_solution/tree/master/0062-unique-paths) |
 | [0152-maximum-product-subarray](https://github.com/YUVARAJRAMESH2007/leetcode_solution/tree/master/0152-maximum-product-subarray) |
 | [0435-non-overlapping-intervals](https://github.com/YUVARAJRAMESH2007/leetcode_solution/tree/master/0435-non-overlapping-intervals) |
+| [0647-palindromic-substrings](https://github.com/YUVARAJRAMESH2007/leetcode_solution/tree/master/0647-palindromic-substrings) |
 | [0918-maximum-sum-circular-subarray](https://github.com/YUVARAJRAMESH2007/leetcode_solution/tree/master/0918-maximum-sum-circular-subarray) |
 ## Queue
 |  |
