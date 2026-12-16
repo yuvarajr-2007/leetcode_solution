@@ -13,6 +13,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0033-search-in-rotated-sorted-array](https://github.com/YUVARAJRAMESH2007/leetcode_solution/tree/master/0033-search-in-rotated-sorted-array) |
 | [0035-search-insert-position](https://github.com/YUVARAJRAMESH2007/leetcode_solution/tree/master/0035-search-insert-position) |
 | [0048-rotate-image](https://github.com/YUVARAJRAMESH2007/leetcode_solution/tree/master/0048-rotate-image) |
+| [0049-group-anagrams](https://github.com/YUVARAJRAMESH2007/leetcode_solution/tree/master/0049-group-anagrams) |
 | [0053-maximum-subarray](https://github.com/YUVARAJRAMESH2007/leetcode_solution/tree/master/0053-maximum-subarray) |
 | [0074-search-a-2d-matrix](https://github.com/YUVARAJRAMESH2007/leetcode_solution/tree/master/0074-search-a-2d-matrix) |
 | [0075-sort-colors](https://github.com/YUVARAJRAMESH2007/leetcode_solution/tree/master/0075-sort-colors) |
@@ -65,6 +66,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0001-two-sum](https://github.com/YUVARAJRAMESH2007/leetcode_solution/tree/master/0001-two-sum) |
 | [0003-longest-substring-without-repeating-characters](https://github.com/YUVARAJRAMESH2007/leetcode_solution/tree/master/0003-longest-substring-without-repeating-characters) |
 | [0017-letter-combinations-of-a-phone-number](https://github.com/YUVARAJRAMESH2007/leetcode_solution/tree/master/0017-letter-combinations-of-a-phone-number) |
+| [0049-group-anagrams](https://github.com/YUVARAJRAMESH2007/leetcode_solution/tree/master/0049-group-anagrams) |
 | [0217-contains-duplicate](https://github.com/YUVARAJRAMESH2007/leetcode_solution/tree/master/0217-contains-duplicate) |
 | [0242-valid-anagram](https://github.com/YUVARAJRAMESH2007/leetcode_solution/tree/master/0242-valid-anagram) |
 | [0350-intersection-of-two-arrays-ii](https://github.com/YUVARAJRAMESH2007/leetcode_solution/tree/master/0350-intersection-of-two-arrays-ii) |
@@ -89,6 +91,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0005-longest-palindromic-substring](https://github.com/YUVARAJRAMESH2007/leetcode_solution/tree/master/0005-longest-palindromic-substring) |
 | [0017-letter-combinations-of-a-phone-number](https://github.com/YUVARAJRAMESH2007/leetcode_solution/tree/master/0017-letter-combinations-of-a-phone-number) |
 | [0020-valid-parentheses](https://github.com/YUVARAJRAMESH2007/leetcode_solution/tree/master/0020-valid-parentheses) |
+| [0049-group-anagrams](https://github.com/YUVARAJRAMESH2007/leetcode_solution/tree/master/0049-group-anagrams) |
 | [0125-valid-palindrome](https://github.com/YUVARAJRAMESH2007/leetcode_solution/tree/master/0125-valid-palindrome) |
 | [0151-reverse-words-in-a-string](https://github.com/YUVARAJRAMESH2007/leetcode_solution/tree/master/0151-reverse-words-in-a-string) |
 | [0242-valid-anagram](https://github.com/YUVARAJRAMESH2007/leetcode_solution/tree/master/0242-valid-anagram) |
@@ -175,6 +178,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0015-3sum](https://github.com/YUVARAJRAMESH2007/leetcode_solution/tree/master/0015-3sum) |
+| [0049-group-anagrams](https://github.com/YUVARAJRAMESH2007/leetcode_solution/tree/master/0049-group-anagrams) |
 | [0075-sort-colors](https://github.com/YUVARAJRAMESH2007/leetcode_solution/tree/master/0075-sort-colors) |
 | [0088-merge-sorted-array](https://github.com/YUVARAJRAMESH2007/leetcode_solution/tree/master/0088-merge-sorted-array) |
 | [0215-kth-largest-element-in-an-array](https://github.com/YUVARAJRAMESH2007/leetcode_solution/tree/master/0215-kth-largest-element-in-an-array) |
