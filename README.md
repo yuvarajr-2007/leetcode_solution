@@ -148,6 +148,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [2396-strictly-palindromic-number](https://github.com/YUVARAJRAMESH2007/leetcode_solution/tree/master/2396-strictly-palindromic-number) |
 | [2427-number-of-common-factors](https://github.com/YUVARAJRAMESH2007/leetcode_solution/tree/master/2427-number-of-common-factors) |
 | [2652-sum-multiples](https://github.com/YUVARAJRAMESH2007/leetcode_solution/tree/master/2652-sum-multiples) |
+| [2739-total-distance-traveled](https://github.com/YUVARAJRAMESH2007/leetcode_solution/tree/master/2739-total-distance-traveled) |
 | [3536-maximum-product-of-two-digits](https://github.com/YUVARAJRAMESH2007/leetcode_solution/tree/master/3536-maximum-product-of-two-digits) |
 ## Two Pointers
 |  |
@@ -191,6 +192,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1603-design-parking-system](https://github.com/YUVARAJRAMESH2007/leetcode_solution/tree/master/1603-design-parking-system) |
 | [1929-concatenation-of-array](https://github.com/YUVARAJRAMESH2007/leetcode_solution/tree/master/1929-concatenation-of-array) |
 | [2293-min-max-game](https://github.com/YUVARAJRAMESH2007/leetcode_solution/tree/master/2293-min-max-game) |
+| [2739-total-distance-traveled](https://github.com/YUVARAJRAMESH2007/leetcode_solution/tree/master/2739-total-distance-traveled) |
 ## Sorting
 |  |
 | ------- |
