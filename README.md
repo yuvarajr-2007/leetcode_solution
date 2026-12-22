@@ -86,6 +86,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0904-fruit-into-baskets](https://github.com/YUVARAJRAMESH2007/leetcode_solution/tree/master/0904-fruit-into-baskets) |
 | [0974-subarray-sums-divisible-by-k](https://github.com/YUVARAJRAMESH2007/leetcode_solution/tree/master/0974-subarray-sums-divisible-by-k) |
 | [1346-check-if-n-and-its-double-exist](https://github.com/YUVARAJRAMESH2007/leetcode_solution/tree/master/1346-check-if-n-and-its-double-exist) |
+| [1347-minimum-number-of-steps-to-make-two-strings-anagram](https://github.com/YUVARAJRAMESH2007/leetcode_solution/tree/master/1347-minimum-number-of-steps-to-make-two-strings-anagram) |
 | [1832-check-if-the-sentence-is-pangram](https://github.com/YUVARAJRAMESH2007/leetcode_solution/tree/master/1832-check-if-the-sentence-is-pangram) |
 | [1876-substrings-of-size-three-with-distinct-characters](https://github.com/YUVARAJRAMESH2007/leetcode_solution/tree/master/1876-substrings-of-size-three-with-distinct-characters) |
 ## String
@@ -115,6 +116,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0771-jewels-and-stones](https://github.com/YUVARAJRAMESH2007/leetcode_solution/tree/master/0771-jewels-and-stones) |
 | [0796-rotate-string](https://github.com/YUVARAJRAMESH2007/leetcode_solution/tree/master/0796-rotate-string) |
 | [1108-defanging-an-ip-address](https://github.com/YUVARAJRAMESH2007/leetcode_solution/tree/master/1108-defanging-an-ip-address) |
+| [1347-minimum-number-of-steps-to-make-two-strings-anagram](https://github.com/YUVARAJRAMESH2007/leetcode_solution/tree/master/1347-minimum-number-of-steps-to-make-two-strings-anagram) |
 | [1456-maximum-number-of-vowels-in-a-substring-of-given-length](https://github.com/YUVARAJRAMESH2007/leetcode_solution/tree/master/1456-maximum-number-of-vowels-in-a-substring-of-given-length) |
 | [1528-shuffle-string](https://github.com/YUVARAJRAMESH2007/leetcode_solution/tree/master/1528-shuffle-string) |
 | [1832-check-if-the-sentence-is-pangram](https://github.com/YUVARAJRAMESH2007/leetcode_solution/tree/master/1832-check-if-the-sentence-is-pangram) |
@@ -256,6 +258,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0383-ransom-note](https://github.com/YUVARAJRAMESH2007/leetcode_solution/tree/master/0383-ransom-note) |
 | [0387-first-unique-character-in-a-string](https://github.com/YUVARAJRAMESH2007/leetcode_solution/tree/master/0387-first-unique-character-in-a-string) |
 | [0621-task-scheduler](https://github.com/YUVARAJRAMESH2007/leetcode_solution/tree/master/0621-task-scheduler) |
+| [1347-minimum-number-of-steps-to-make-two-strings-anagram](https://github.com/YUVARAJRAMESH2007/leetcode_solution/tree/master/1347-minimum-number-of-steps-to-make-two-strings-anagram) |
 | [1603-design-parking-system](https://github.com/YUVARAJRAMESH2007/leetcode_solution/tree/master/1603-design-parking-system) |
 | [1876-substrings-of-size-three-with-distinct-characters](https://github.com/YUVARAJRAMESH2007/leetcode_solution/tree/master/1876-substrings-of-size-three-with-distinct-characters) |
 ## Prefix Sum
