@@ -139,6 +139,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0507-perfect-number](https://github.com/YUVARAJRAMESH2007/leetcode_solution/tree/master/0507-perfect-number) |
 | [0509-fibonacci-number](https://github.com/YUVARAJRAMESH2007/leetcode_solution/tree/master/0509-fibonacci-number) |
 | [0556-next-greater-element-iii](https://github.com/YUVARAJRAMESH2007/leetcode_solution/tree/master/0556-next-greater-element-iii) |
+| [1137-n-th-tribonacci-number](https://github.com/YUVARAJRAMESH2007/leetcode_solution/tree/master/1137-n-th-tribonacci-number) |
 | [2396-strictly-palindromic-number](https://github.com/YUVARAJRAMESH2007/leetcode_solution/tree/master/2396-strictly-palindromic-number) |
 | [3536-maximum-product-of-two-digits](https://github.com/YUVARAJRAMESH2007/leetcode_solution/tree/master/3536-maximum-product-of-two-digits) |
 ## Two Pointers
@@ -299,6 +300,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0509-fibonacci-number](https://github.com/YUVARAJRAMESH2007/leetcode_solution/tree/master/0509-fibonacci-number) |
 | [0647-palindromic-substrings](https://github.com/YUVARAJRAMESH2007/leetcode_solution/tree/master/0647-palindromic-substrings) |
 | [0918-maximum-sum-circular-subarray](https://github.com/YUVARAJRAMESH2007/leetcode_solution/tree/master/0918-maximum-sum-circular-subarray) |
+| [1137-n-th-tribonacci-number](https://github.com/YUVARAJRAMESH2007/leetcode_solution/tree/master/1137-n-th-tribonacci-number) |
 ## Queue
 |  |
 | ------- |
@@ -389,4 +391,5 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0509-fibonacci-number](https://github.com/YUVARAJRAMESH2007/leetcode_solution/tree/master/0509-fibonacci-number) |
+| [1137-n-th-tribonacci-number](https://github.com/YUVARAJRAMESH2007/leetcode_solution/tree/master/1137-n-th-tribonacci-number) |
 <!---LeetCode Topics End-->
