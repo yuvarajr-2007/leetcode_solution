@@ -142,6 +142,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1137-n-th-tribonacci-number](https://github.com/YUVARAJRAMESH2007/leetcode_solution/tree/master/1137-n-th-tribonacci-number) |
 | [1281-subtract-the-product-and-sum-of-digits-of-an-integer](https://github.com/YUVARAJRAMESH2007/leetcode_solution/tree/master/1281-subtract-the-product-and-sum-of-digits-of-an-integer) |
 | [1342-number-of-steps-to-reduce-a-number-to-zero](https://github.com/YUVARAJRAMESH2007/leetcode_solution/tree/master/1342-number-of-steps-to-reduce-a-number-to-zero) |
+| [1952-three-divisors](https://github.com/YUVARAJRAMESH2007/leetcode_solution/tree/master/1952-three-divisors) |
 | [2396-strictly-palindromic-number](https://github.com/YUVARAJRAMESH2007/leetcode_solution/tree/master/2396-strictly-palindromic-number) |
 | [3536-maximum-product-of-two-digits](https://github.com/YUVARAJRAMESH2007/leetcode_solution/tree/master/3536-maximum-product-of-two-digits) |
 ## Two Pointers
@@ -395,4 +396,20 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0509-fibonacci-number](https://github.com/YUVARAJRAMESH2007/leetcode_solution/tree/master/0509-fibonacci-number) |
 | [1137-n-th-tribonacci-number](https://github.com/YUVARAJRAMESH2007/leetcode_solution/tree/master/1137-n-th-tribonacci-number) |
+## Enumeration
+|  |
+| ------- |
+| [1952-three-divisors](https://github.com/YUVARAJRAMESH2007/leetcode_solution/tree/master/1952-three-divisors) |
+## Number Theory
+|  |
+| ------- |
+| [1952-three-divisors](https://github.com/YUVARAJRAMESH2007/leetcode_solution/tree/master/1952-three-divisors) |
+## Prime Factorization
+|  |
+| ------- |
+| [1952-three-divisors](https://github.com/YUVARAJRAMESH2007/leetcode_solution/tree/master/1952-three-divisors) |
+## Sieve Theory
+|  |
+| ------- |
+| [1952-three-divisors](https://github.com/YUVARAJRAMESH2007/leetcode_solution/tree/master/1952-three-divisors) |
 <!---LeetCode Topics End-->
