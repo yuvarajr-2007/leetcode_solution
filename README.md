@@ -141,6 +141,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0556-next-greater-element-iii](https://github.com/YUVARAJRAMESH2007/leetcode_solution/tree/master/0556-next-greater-element-iii) |
 | [1137-n-th-tribonacci-number](https://github.com/YUVARAJRAMESH2007/leetcode_solution/tree/master/1137-n-th-tribonacci-number) |
 | [1281-subtract-the-product-and-sum-of-digits-of-an-integer](https://github.com/YUVARAJRAMESH2007/leetcode_solution/tree/master/1281-subtract-the-product-and-sum-of-digits-of-an-integer) |
+| [1342-number-of-steps-to-reduce-a-number-to-zero](https://github.com/YUVARAJRAMESH2007/leetcode_solution/tree/master/1342-number-of-steps-to-reduce-a-number-to-zero) |
 | [2396-strictly-palindromic-number](https://github.com/YUVARAJRAMESH2007/leetcode_solution/tree/master/2396-strictly-palindromic-number) |
 | [3536-maximum-product-of-two-digits](https://github.com/YUVARAJRAMESH2007/leetcode_solution/tree/master/3536-maximum-product-of-two-digits) |
 ## Two Pointers
@@ -240,6 +241,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0231-power-of-two](https://github.com/YUVARAJRAMESH2007/leetcode_solution/tree/master/0231-power-of-two) |
 | [0287-find-the-duplicate-number](https://github.com/YUVARAJRAMESH2007/leetcode_solution/tree/master/0287-find-the-duplicate-number) |
 | [0389-find-the-difference](https://github.com/YUVARAJRAMESH2007/leetcode_solution/tree/master/0389-find-the-difference) |
+| [1342-number-of-steps-to-reduce-a-number-to-zero](https://github.com/YUVARAJRAMESH2007/leetcode_solution/tree/master/1342-number-of-steps-to-reduce-a-number-to-zero) |
 ## Backtracking
 |  |
 | ------- |
