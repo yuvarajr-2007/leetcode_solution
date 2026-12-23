@@ -70,6 +70,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0003-longest-substring-without-repeating-characters](https://github.com/YUVARAJRAMESH2007/leetcode_solution/tree/master/0003-longest-substring-without-repeating-characters) |
 | [0017-letter-combinations-of-a-phone-number](https://github.com/YUVARAJRAMESH2007/leetcode_solution/tree/master/0017-letter-combinations-of-a-phone-number) |
 | [0049-group-anagrams](https://github.com/YUVARAJRAMESH2007/leetcode_solution/tree/master/0049-group-anagrams) |
+| [0202-happy-number](https://github.com/YUVARAJRAMESH2007/leetcode_solution/tree/master/0202-happy-number) |
 | [0217-contains-duplicate](https://github.com/YUVARAJRAMESH2007/leetcode_solution/tree/master/0217-contains-duplicate) |
 | [0242-valid-anagram](https://github.com/YUVARAJRAMESH2007/leetcode_solution/tree/master/0242-valid-anagram) |
 | [0350-intersection-of-two-arrays-ii](https://github.com/YUVARAJRAMESH2007/leetcode_solution/tree/master/0350-intersection-of-two-arrays-ii) |
@@ -134,6 +135,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0050-powx-n](https://github.com/YUVARAJRAMESH2007/leetcode_solution/tree/master/0050-powx-n) |
 | [0062-unique-paths](https://github.com/YUVARAJRAMESH2007/leetcode_solution/tree/master/0062-unique-paths) |
 | [0189-rotate-array](https://github.com/YUVARAJRAMESH2007/leetcode_solution/tree/master/0189-rotate-array) |
+| [0202-happy-number](https://github.com/YUVARAJRAMESH2007/leetcode_solution/tree/master/0202-happy-number) |
 | [0231-power-of-two](https://github.com/YUVARAJRAMESH2007/leetcode_solution/tree/master/0231-power-of-two) |
 | [0263-ugly-number](https://github.com/YUVARAJRAMESH2007/leetcode_solution/tree/master/0263-ugly-number) |
 | [0367-valid-perfect-square](https://github.com/YUVARAJRAMESH2007/leetcode_solution/tree/master/0367-valid-perfect-square) |
@@ -165,6 +167,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0151-reverse-words-in-a-string](https://github.com/YUVARAJRAMESH2007/leetcode_solution/tree/master/0151-reverse-words-in-a-string) |
 | [0167-two-sum-ii-input-array-is-sorted](https://github.com/YUVARAJRAMESH2007/leetcode_solution/tree/master/0167-two-sum-ii-input-array-is-sorted) |
 | [0189-rotate-array](https://github.com/YUVARAJRAMESH2007/leetcode_solution/tree/master/0189-rotate-array) |
+| [0202-happy-number](https://github.com/YUVARAJRAMESH2007/leetcode_solution/tree/master/0202-happy-number) |
 | [0283-move-zeroes](https://github.com/YUVARAJRAMESH2007/leetcode_solution/tree/master/0283-move-zeroes) |
 | [0287-find-the-duplicate-number](https://github.com/YUVARAJRAMESH2007/leetcode_solution/tree/master/0287-find-the-duplicate-number) |
 | [0344-reverse-string](https://github.com/YUVARAJRAMESH2007/leetcode_solution/tree/master/0344-reverse-string) |
@@ -432,4 +435,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [2427-number-of-common-factors](https://github.com/YUVARAJRAMESH2007/leetcode_solution/tree/master/2427-number-of-common-factors) |
+## Floyd's Cycle Finding Algorithm
+|  |
+| ------- |
+| [0202-happy-number](https://github.com/YUVARAJRAMESH2007/leetcode_solution/tree/master/0202-happy-number) |
 <!---LeetCode Topics End-->
