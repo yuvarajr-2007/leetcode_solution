@@ -138,6 +138,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0202-happy-number](https://github.com/YUVARAJRAMESH2007/leetcode_solution/tree/master/0202-happy-number) |
 | [0231-power-of-two](https://github.com/YUVARAJRAMESH2007/leetcode_solution/tree/master/0231-power-of-two) |
 | [0263-ugly-number](https://github.com/YUVARAJRAMESH2007/leetcode_solution/tree/master/0263-ugly-number) |
+| [0326-power-of-three](https://github.com/YUVARAJRAMESH2007/leetcode_solution/tree/master/0326-power-of-three) |
 | [0367-valid-perfect-square](https://github.com/YUVARAJRAMESH2007/leetcode_solution/tree/master/0367-valid-perfect-square) |
 | [0412-fizz-buzz](https://github.com/YUVARAJRAMESH2007/leetcode_solution/tree/master/0412-fizz-buzz) |
 | [0415-add-strings](https://github.com/YUVARAJRAMESH2007/leetcode_solution/tree/master/0415-add-strings) |
@@ -350,6 +351,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0050-powx-n](https://github.com/YUVARAJRAMESH2007/leetcode_solution/tree/master/0050-powx-n) |
 | [0206-reverse-linked-list](https://github.com/YUVARAJRAMESH2007/leetcode_solution/tree/master/0206-reverse-linked-list) |
 | [0231-power-of-two](https://github.com/YUVARAJRAMESH2007/leetcode_solution/tree/master/0231-power-of-two) |
+| [0326-power-of-three](https://github.com/YUVARAJRAMESH2007/leetcode_solution/tree/master/0326-power-of-three) |
 | [0509-fibonacci-number](https://github.com/YUVARAJRAMESH2007/leetcode_solution/tree/master/0509-fibonacci-number) |
 ## Greedy
 |  |
