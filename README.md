@@ -153,6 +153,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [2396-strictly-palindromic-number](https://github.com/YUVARAJRAMESH2007/leetcode_solution/tree/master/2396-strictly-palindromic-number) |
 | [2427-number-of-common-factors](https://github.com/YUVARAJRAMESH2007/leetcode_solution/tree/master/2427-number-of-common-factors) |
 | [2520-count-the-digits-that-divide-a-number](https://github.com/YUVARAJRAMESH2007/leetcode_solution/tree/master/2520-count-the-digits-that-divide-a-number) |
+| [2591-distribute-money-to-maximum-children](https://github.com/YUVARAJRAMESH2007/leetcode_solution/tree/master/2591-distribute-money-to-maximum-children) |
 | [2652-sum-multiples](https://github.com/YUVARAJRAMESH2007/leetcode_solution/tree/master/2652-sum-multiples) |
 | [2739-total-distance-traveled](https://github.com/YUVARAJRAMESH2007/leetcode_solution/tree/master/2739-total-distance-traveled) |
 | [3099-harshad-number](https://github.com/YUVARAJRAMESH2007/leetcode_solution/tree/master/3099-harshad-number) |
@@ -364,6 +365,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0435-non-overlapping-intervals](https://github.com/YUVARAJRAMESH2007/leetcode_solution/tree/master/0435-non-overlapping-intervals) |
 | [0455-assign-cookies](https://github.com/YUVARAJRAMESH2007/leetcode_solution/tree/master/0455-assign-cookies) |
 | [0621-task-scheduler](https://github.com/YUVARAJRAMESH2007/leetcode_solution/tree/master/0621-task-scheduler) |
+| [2591-distribute-money-to-maximum-children](https://github.com/YUVARAJRAMESH2007/leetcode_solution/tree/master/2591-distribute-money-to-maximum-children) |
 | [3545-minimum-deletions-for-at-most-k-distinct-characters](https://github.com/YUVARAJRAMESH2007/leetcode_solution/tree/master/3545-minimum-deletions-for-at-most-k-distinct-characters) |
 ## Heap (Priority Queue)
 |  |
