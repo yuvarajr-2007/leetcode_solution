@@ -51,6 +51,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0974-subarray-sums-divisible-by-k](https://github.com/YUVARAJRAMESH2007/leetcode_solution/tree/master/0974-subarray-sums-divisible-by-k) |
 | [0977-squares-of-a-sorted-array](https://github.com/YUVARAJRAMESH2007/leetcode_solution/tree/master/0977-squares-of-a-sorted-array) |
 | [0999-available-captures-for-rook](https://github.com/YUVARAJRAMESH2007/leetcode_solution/tree/master/0999-available-captures-for-rook) |
+| [1217-minimum-cost-to-move-chips-to-the-same-position](https://github.com/YUVARAJRAMESH2007/leetcode_solution/tree/master/1217-minimum-cost-to-move-chips-to-the-same-position) |
 | [1299-replace-elements-with-greatest-element-on-right-side](https://github.com/YUVARAJRAMESH2007/leetcode_solution/tree/master/1299-replace-elements-with-greatest-element-on-right-side) |
 | [1346-check-if-n-and-its-double-exist](https://github.com/YUVARAJRAMESH2007/leetcode_solution/tree/master/1346-check-if-n-and-its-double-exist) |
 | [1351-count-negative-numbers-in-a-sorted-matrix](https://github.com/YUVARAJRAMESH2007/leetcode_solution/tree/master/1351-count-negative-numbers-in-a-sorted-matrix) |
@@ -148,6 +149,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0509-fibonacci-number](https://github.com/YUVARAJRAMESH2007/leetcode_solution/tree/master/0509-fibonacci-number) |
 | [0556-next-greater-element-iii](https://github.com/YUVARAJRAMESH2007/leetcode_solution/tree/master/0556-next-greater-element-iii) |
 | [1137-n-th-tribonacci-number](https://github.com/YUVARAJRAMESH2007/leetcode_solution/tree/master/1137-n-th-tribonacci-number) |
+| [1217-minimum-cost-to-move-chips-to-the-same-position](https://github.com/YUVARAJRAMESH2007/leetcode_solution/tree/master/1217-minimum-cost-to-move-chips-to-the-same-position) |
 | [1281-subtract-the-product-and-sum-of-digits-of-an-integer](https://github.com/YUVARAJRAMESH2007/leetcode_solution/tree/master/1281-subtract-the-product-and-sum-of-digits-of-an-integer) |
 | [1342-number-of-steps-to-reduce-a-number-to-zero](https://github.com/YUVARAJRAMESH2007/leetcode_solution/tree/master/1342-number-of-steps-to-reduce-a-number-to-zero) |
 | [1523-count-odd-numbers-in-an-interval-range](https://github.com/YUVARAJRAMESH2007/leetcode_solution/tree/master/1523-count-odd-numbers-in-an-interval-range) |
@@ -373,6 +375,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0435-non-overlapping-intervals](https://github.com/YUVARAJRAMESH2007/leetcode_solution/tree/master/0435-non-overlapping-intervals) |
 | [0455-assign-cookies](https://github.com/YUVARAJRAMESH2007/leetcode_solution/tree/master/0455-assign-cookies) |
 | [0621-task-scheduler](https://github.com/YUVARAJRAMESH2007/leetcode_solution/tree/master/0621-task-scheduler) |
+| [1217-minimum-cost-to-move-chips-to-the-same-position](https://github.com/YUVARAJRAMESH2007/leetcode_solution/tree/master/1217-minimum-cost-to-move-chips-to-the-same-position) |
 | [2591-distribute-money-to-maximum-children](https://github.com/YUVARAJRAMESH2007/leetcode_solution/tree/master/2591-distribute-money-to-maximum-children) |
 | [3545-minimum-deletions-for-at-most-k-distinct-characters](https://github.com/YUVARAJRAMESH2007/leetcode_solution/tree/master/3545-minimum-deletions-for-at-most-k-distinct-characters) |
 ## Heap (Priority Queue)
