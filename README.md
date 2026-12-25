@@ -263,6 +263,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0287-find-the-duplicate-number](https://github.com/YUVARAJRAMESH2007/leetcode_solution/tree/master/0287-find-the-duplicate-number) |
 | [0342-power-of-four](https://github.com/YUVARAJRAMESH2007/leetcode_solution/tree/master/0342-power-of-four) |
 | [0389-find-the-difference](https://github.com/YUVARAJRAMESH2007/leetcode_solution/tree/master/0389-find-the-difference) |
+| [0461-hamming-distance](https://github.com/YUVARAJRAMESH2007/leetcode_solution/tree/master/0461-hamming-distance) |
 | [1342-number-of-steps-to-reduce-a-number-to-zero](https://github.com/YUVARAJRAMESH2007/leetcode_solution/tree/master/1342-number-of-steps-to-reduce-a-number-to-zero) |
 ## Backtracking
 |  |
