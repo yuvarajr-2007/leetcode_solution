@@ -64,6 +64,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [2293-min-max-game](https://github.com/YUVARAJRAMESH2007/leetcode_solution/tree/master/2293-min-max-game) |
 | [2319-check-if-matrix-is-x-matrix](https://github.com/YUVARAJRAMESH2007/leetcode_solution/tree/master/2319-check-if-matrix-is-x-matrix) |
 | [2455-average-value-of-even-numbers-that-are-divisible-by-three](https://github.com/YUVARAJRAMESH2007/leetcode_solution/tree/master/2455-average-value-of-even-numbers-that-are-divisible-by-three) |
+| [2535-difference-between-element-sum-and-digit-sum-of-an-array](https://github.com/YUVARAJRAMESH2007/leetcode_solution/tree/master/2535-difference-between-element-sum-and-digit-sum-of-an-array) |
 | [2574-left-and-right-sum-differences](https://github.com/YUVARAJRAMESH2007/leetcode_solution/tree/master/2574-left-and-right-sum-differences) |
 ## Hash Table
 |  |
@@ -159,6 +160,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [2427-number-of-common-factors](https://github.com/YUVARAJRAMESH2007/leetcode_solution/tree/master/2427-number-of-common-factors) |
 | [2455-average-value-of-even-numbers-that-are-divisible-by-three](https://github.com/YUVARAJRAMESH2007/leetcode_solution/tree/master/2455-average-value-of-even-numbers-that-are-divisible-by-three) |
 | [2520-count-the-digits-that-divide-a-number](https://github.com/YUVARAJRAMESH2007/leetcode_solution/tree/master/2520-count-the-digits-that-divide-a-number) |
+| [2535-difference-between-element-sum-and-digit-sum-of-an-array](https://github.com/YUVARAJRAMESH2007/leetcode_solution/tree/master/2535-difference-between-element-sum-and-digit-sum-of-an-array) |
 | [2591-distribute-money-to-maximum-children](https://github.com/YUVARAJRAMESH2007/leetcode_solution/tree/master/2591-distribute-money-to-maximum-children) |
 | [2652-sum-multiples](https://github.com/YUVARAJRAMESH2007/leetcode_solution/tree/master/2652-sum-multiples) |
 | [2739-total-distance-traveled](https://github.com/YUVARAJRAMESH2007/leetcode_solution/tree/master/2739-total-distance-traveled) |
