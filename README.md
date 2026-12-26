@@ -63,6 +63,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1929-concatenation-of-array](https://github.com/YUVARAJRAMESH2007/leetcode_solution/tree/master/1929-concatenation-of-array) |
 | [2293-min-max-game](https://github.com/YUVARAJRAMESH2007/leetcode_solution/tree/master/2293-min-max-game) |
 | [2319-check-if-matrix-is-x-matrix](https://github.com/YUVARAJRAMESH2007/leetcode_solution/tree/master/2319-check-if-matrix-is-x-matrix) |
+| [2455-average-value-of-even-numbers-that-are-divisible-by-three](https://github.com/YUVARAJRAMESH2007/leetcode_solution/tree/master/2455-average-value-of-even-numbers-that-are-divisible-by-three) |
 | [2574-left-and-right-sum-differences](https://github.com/YUVARAJRAMESH2007/leetcode_solution/tree/master/2574-left-and-right-sum-differences) |
 ## Hash Table
 |  |
@@ -156,6 +157,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1952-three-divisors](https://github.com/YUVARAJRAMESH2007/leetcode_solution/tree/master/1952-three-divisors) |
 | [2396-strictly-palindromic-number](https://github.com/YUVARAJRAMESH2007/leetcode_solution/tree/master/2396-strictly-palindromic-number) |
 | [2427-number-of-common-factors](https://github.com/YUVARAJRAMESH2007/leetcode_solution/tree/master/2427-number-of-common-factors) |
+| [2455-average-value-of-even-numbers-that-are-divisible-by-three](https://github.com/YUVARAJRAMESH2007/leetcode_solution/tree/master/2455-average-value-of-even-numbers-that-are-divisible-by-three) |
 | [2520-count-the-digits-that-divide-a-number](https://github.com/YUVARAJRAMESH2007/leetcode_solution/tree/master/2520-count-the-digits-that-divide-a-number) |
 | [2591-distribute-money-to-maximum-children](https://github.com/YUVARAJRAMESH2007/leetcode_solution/tree/master/2591-distribute-money-to-maximum-children) |
 | [2652-sum-multiples](https://github.com/YUVARAJRAMESH2007/leetcode_solution/tree/master/2652-sum-multiples) |
