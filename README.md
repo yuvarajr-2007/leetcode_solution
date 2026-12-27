@@ -130,6 +130,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1859-sorting-the-sentence](https://github.com/YUVARAJRAMESH2007/leetcode_solution/tree/master/1859-sorting-the-sentence) |
 | [1876-substrings-of-size-three-with-distinct-characters](https://github.com/YUVARAJRAMESH2007/leetcode_solution/tree/master/1876-substrings-of-size-three-with-distinct-characters) |
 | [3545-minimum-deletions-for-at-most-k-distinct-characters](https://github.com/YUVARAJRAMESH2007/leetcode_solution/tree/master/3545-minimum-deletions-for-at-most-k-distinct-characters) |
+| [3894-traffic-signal-color](https://github.com/YUVARAJRAMESH2007/leetcode_solution/tree/master/3894-traffic-signal-color) |
 ## Math
 |  |
 | ------- |
@@ -169,6 +170,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [2739-total-distance-traveled](https://github.com/YUVARAJRAMESH2007/leetcode_solution/tree/master/2739-total-distance-traveled) |
 | [3099-harshad-number](https://github.com/YUVARAJRAMESH2007/leetcode_solution/tree/master/3099-harshad-number) |
 | [3536-maximum-product-of-two-digits](https://github.com/YUVARAJRAMESH2007/leetcode_solution/tree/master/3536-maximum-product-of-two-digits) |
+| [3894-traffic-signal-color](https://github.com/YUVARAJRAMESH2007/leetcode_solution/tree/master/3894-traffic-signal-color) |
 ## Two Pointers
 |  |
 | ------- |
@@ -213,6 +215,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1929-concatenation-of-array](https://github.com/YUVARAJRAMESH2007/leetcode_solution/tree/master/1929-concatenation-of-array) |
 | [2293-min-max-game](https://github.com/YUVARAJRAMESH2007/leetcode_solution/tree/master/2293-min-max-game) |
 | [2739-total-distance-traveled](https://github.com/YUVARAJRAMESH2007/leetcode_solution/tree/master/2739-total-distance-traveled) |
+| [3894-traffic-signal-color](https://github.com/YUVARAJRAMESH2007/leetcode_solution/tree/master/3894-traffic-signal-color) |
 ## Sorting
 |  |
 | ------- |
