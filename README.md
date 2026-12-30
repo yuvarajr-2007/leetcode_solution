@@ -129,6 +129,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0709-to-lower-case](https://github.com/YUVARAJRAMESH2007/leetcode_solution/tree/master/0709-to-lower-case) |
 | [0771-jewels-and-stones](https://github.com/YUVARAJRAMESH2007/leetcode_solution/tree/master/0771-jewels-and-stones) |
 | [0796-rotate-string](https://github.com/YUVARAJRAMESH2007/leetcode_solution/tree/master/0796-rotate-string) |
+| [0921-minimum-add-to-make-parentheses-valid](https://github.com/YUVARAJRAMESH2007/leetcode_solution/tree/master/0921-minimum-add-to-make-parentheses-valid) |
 | [1108-defanging-an-ip-address](https://github.com/YUVARAJRAMESH2007/leetcode_solution/tree/master/1108-defanging-an-ip-address) |
 | [1347-minimum-number-of-steps-to-make-two-strings-anagram](https://github.com/YUVARAJRAMESH2007/leetcode_solution/tree/master/1347-minimum-number-of-steps-to-make-two-strings-anagram) |
 | [1456-maximum-number-of-vowels-in-a-substring-of-given-length](https://github.com/YUVARAJRAMESH2007/leetcode_solution/tree/master/1456-maximum-number-of-vowels-in-a-substring-of-given-length) |
@@ -385,6 +386,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0020-valid-parentheses](https://github.com/YUVARAJRAMESH2007/leetcode_solution/tree/master/0020-valid-parentheses) |
 | [0496-next-greater-element-i](https://github.com/YUVARAJRAMESH2007/leetcode_solution/tree/master/0496-next-greater-element-i) |
 | [0503-next-greater-element-ii](https://github.com/YUVARAJRAMESH2007/leetcode_solution/tree/master/0503-next-greater-element-ii) |
+| [0921-minimum-add-to-make-parentheses-valid](https://github.com/YUVARAJRAMESH2007/leetcode_solution/tree/master/0921-minimum-add-to-make-parentheses-valid) |
 | [1544-make-the-string-great](https://github.com/YUVARAJRAMESH2007/leetcode_solution/tree/master/1544-make-the-string-great) |
 | [2390-removing-stars-from-a-string](https://github.com/YUVARAJRAMESH2007/leetcode_solution/tree/master/2390-removing-stars-from-a-string) |
 ## Monotonic Stack
@@ -409,6 +411,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0435-non-overlapping-intervals](https://github.com/YUVARAJRAMESH2007/leetcode_solution/tree/master/0435-non-overlapping-intervals) |
 | [0455-assign-cookies](https://github.com/YUVARAJRAMESH2007/leetcode_solution/tree/master/0455-assign-cookies) |
 | [0621-task-scheduler](https://github.com/YUVARAJRAMESH2007/leetcode_solution/tree/master/0621-task-scheduler) |
+| [0921-minimum-add-to-make-parentheses-valid](https://github.com/YUVARAJRAMESH2007/leetcode_solution/tree/master/0921-minimum-add-to-make-parentheses-valid) |
 | [1217-minimum-cost-to-move-chips-to-the-same-position](https://github.com/YUVARAJRAMESH2007/leetcode_solution/tree/master/1217-minimum-cost-to-move-chips-to-the-same-position) |
 | [2591-distribute-money-to-maximum-children](https://github.com/YUVARAJRAMESH2007/leetcode_solution/tree/master/2591-distribute-money-to-maximum-children) |
 | [3545-minimum-deletions-for-at-most-k-distinct-characters](https://github.com/YUVARAJRAMESH2007/leetcode_solution/tree/master/3545-minimum-deletions-for-at-most-k-distinct-characters) |
@@ -497,4 +500,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0141-linked-list-cycle](https://github.com/YUVARAJRAMESH2007/leetcode_solution/tree/master/0141-linked-list-cycle) |
 | [0142-linked-list-cycle-ii](https://github.com/YUVARAJRAMESH2007/leetcode_solution/tree/master/0142-linked-list-cycle-ii) |
 | [0202-happy-number](https://github.com/YUVARAJRAMESH2007/leetcode_solution/tree/master/0202-happy-number) |
+## Bracket Sequences
+|  |
+| ------- |
+| [0921-minimum-add-to-make-parentheses-valid](https://github.com/YUVARAJRAMESH2007/leetcode_solution/tree/master/0921-minimum-add-to-make-parentheses-valid) |
 <!---LeetCode Topics End-->
