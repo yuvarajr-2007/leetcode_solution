@@ -140,6 +140,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1859-sorting-the-sentence](https://github.com/YUVARAJRAMESH2007/leetcode_solution/tree/master/1859-sorting-the-sentence) |
 | [1876-substrings-of-size-three-with-distinct-characters](https://github.com/YUVARAJRAMESH2007/leetcode_solution/tree/master/1876-substrings-of-size-three-with-distinct-characters) |
 | [2390-removing-stars-from-a-string](https://github.com/YUVARAJRAMESH2007/leetcode_solution/tree/master/2390-removing-stars-from-a-string) |
+| [3110-score-of-a-string](https://github.com/YUVARAJRAMESH2007/leetcode_solution/tree/master/3110-score-of-a-string) |
 | [3545-minimum-deletions-for-at-most-k-distinct-characters](https://github.com/YUVARAJRAMESH2007/leetcode_solution/tree/master/3545-minimum-deletions-for-at-most-k-distinct-characters) |
 | [3894-traffic-signal-color](https://github.com/YUVARAJRAMESH2007/leetcode_solution/tree/master/3894-traffic-signal-color) |
 ## Math
